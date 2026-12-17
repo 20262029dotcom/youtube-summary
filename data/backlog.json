@@ -2,46 +2,5 @@
  "listed": {
   "PL373TTM9-lRUGGionb_EywRphI2u8OOjQ": "2026-11-08T20:20+09:00"
  },
- "queue": {
-  "YWW4W5T9SpU": {
-   "id": "YWW4W5T9SpU",
-   "channel": "터보832 TV · 부동산 임장",
-   "title": "'이것' 모르고 부동산 투자했다가 폭망하는 사람 여럿 봤습니다..",
-   "url": "https://www.youtube.com/watch?v=YWW4W5T9SpU",
-   "thumb": "https://i.ytimg.com/vi/YWW4W5T9SpU/mqdefault.jpg",
-   "published": "2026-07-08T09:00+09:00",
-   "minutes": 7,
-   "_desc": ""
-  },
-  "Q4Uh5JsEo-g": {
-   "id": "Q4Uh5JsEo-g",
-   "channel": "터보832 TV · 부동산 임장",
-   "title": "압구정 3구역 재건축 투자, \"이것\" 꼭 확인 해야 합니다.",
-   "url": "https://www.youtube.com/watch?v=Q4Uh5JsEo-g",
-   "thumb": "https://i.ytimg.com/vi/Q4Uh5JsEo-g/mqdefault.jpg",
-   "published": "2026-06-08T09:00+09:00",
-   "minutes": 6,
-   "_desc": ""
-  },
-  "32DVpIcJ1i4": {
-   "id": "32DVpIcJ1i4",
-   "channel": "터보832 TV · 부동산 임장",
-   "title": "리모델링 아파트 고민하고 계신 분들은 꼭 봐야합니다",
-   "url": "https://www.youtube.com/watch?v=32DVpIcJ1i4",
-   "thumb": "https://i.ytimg.com/vi/32DVpIcJ1i4/mqdefault.jpg",
-   "published": "2026-04-08T09:00+09:00",
-   "minutes": 5,
-   "_desc": ""
-  },
-  "4oDmcVwWvIE": {
-   "id": "4oDmcVwWvIE",
-   "channel": "터보832 TV · 부동산 임장",
-   "title": "잠실 한강변 마지막 재건축이 될 '이곳'의 투자 가치는? [미공개판]",
-   "url": "https://www.youtube.com/watch?v=4oDmcVwWvIE",
-   "thumb": "https://i.ytimg.com/vi/4oDmcVwWvIE/mqdefault.jpg",
-   "published": "2026-01-08T09:00+09:00",
-   "minutes": 5,
-   "_desc": ""
-  }
- }
+ "queue": {}
 }
